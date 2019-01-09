@@ -30,9 +30,9 @@ The default pinout (may be changed in the code)
 | Role             |  Battery      | Teensy 3.5    |  XV11LIDAR | DRV8833   | 
 |------------------|---------------|---------------|------------|-----------|
 | Main +           |     +         |               |            | VMotor (+)|
-| Main - (ground)  |     -         |               |            | VMotor (-)|
+| Ground           |     -         |               |            | VMotor (-)|
 | Motor speed (1)  |               | 6 (PWM)       |            |   AIN1    |
-| Motor speed (2)  |               |               |            |   -       |
+| Motor speed (2)  |     -         |               |             |   AIN2    |
 | Motor +          |               |               | red (pwr)  |   AOUT1   |
 | Motor -          |               |               | black (gnd)|   AOUT2   |
 | Motor driver on  |               |Logic High (or +) |            |  Sleep    |
